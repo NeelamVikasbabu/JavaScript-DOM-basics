@@ -1,0 +1,344 @@
+header{
+    background-color: blue;
+    padding: 20px;
+    text-align: center;
+    border: solid black 3px;
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.HI3RuQYPbe3f4t326TWHpAHaE8?w=580&h=387&rs=1&pid=ImgDetMain&o=7&rm=3);    
+}
+
+main{
+    background-image: url(https://wallpapercave.com/wp/wp4948595.jpg);
+    text-align: center;
+    border: solid black 3px;
+   min-height:100vh;
+   background-size:cover;
+   background-position:center;
+   background-repeat:no-repeat;
+}
+*{
+    margin: 0px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    grid-template-rows: repeat(3, 200px);
+    background-color: grey;
+    margin: 10px;
+    
+}
+.g1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin: 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: orangered;
+}
+
+@media(max-width:600px){
+
+   main{
+      background-image:url("https://wallpapercave.com/wp/wp3519545.jpg");
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+   }
+   header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+   }
+}
+.media{
+   display:flex;
+   flex-direction:column;
+   align-items:center;
+   gap:25px;
+   padding:40px 20px;
+}
+.media img{
+   width:700px;
+   max-width:100%;
+   border-radius:15px;
+}
+.media video{
+   width:700px;
+   max-width:100%;
+   border-radius:15px;
+}
+.media iframe{
+   width:700px;
+   max-width:100%;
+   border-radius:15px;
+}
+.media audio{
+   width:400px;
+   max-width:100%;
+}
+
+.media{
+    padding: 20px;
+    margin-top: 30px;
+    border: 2px solid black;
+}
+h1{
+    color: red;
+    font-size: 40px;
+    font-family: Arial;
+    margin: 0px;
+    padding-bottom: 20px;
+    text-shadow: 2px 2px 5px gray;
+}   
+
+
+.positions{
+    background-color: maroon;
+    border: 5px solid black;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    position: relative; 
+    overflow: hidden;
+}
+@keyframes move{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(20px);
+    }
+
+
+}
+.boll{
+    margin: 20px;
+    display: flex;
+    height: 100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+    background-color: red;
+    align-items: center;
+    font-size:25px;
+     animation:move 2s infinite alternate;
+}
+.b1{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: static;
+    font-size: 2rem;
+    box-shadow: 5px 5px 10px blue;
+}
+
+.b2{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: relative;
+    top:20px;
+    left: 20px;
+    opacity: 0.5;
+}
+
+.b3{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    right: 10px;
+}
+
+.b4{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: fixed;
+    top: 20px;
+    right: 50px;
+}
+
+.b5{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: sticky;
+    top: 20px;
+
+}
+.b6{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: absolute;
+    left: 50px;
+    bottom: 100px;
+    z-index: 100;
+    opacity: 0.7;
+}
+.b7{
+    background-color: gold;
+    padding: 20px;
+    border: 2px solid black;
+    position: absolute;
+    left: 20px;
+    z-index: 10;
+}
+
+.skills{
+      display: flex;
+    justify-content: space-evenly;
+    border: 2px solid;
+    padding: 10px;
+    background-color: purple;
+}
+  
+.image{
+   height: 400px;
+   width: 250px;
+   box-shadow:5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.img{
+    height: 350px;
+}
+.top{
+    color: black;
+    padding: 5px;
+    height: 40px;
+    width: 40px;
+    text-align: center;
+    background-color: lightgreen;
+    border: black solid 2px;
+    border-radius: 50%;
+    text-decoration: none;
+    line-height: 40px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+
+}
+.top:hover{
+    color: white;
+    background-color: darkgreen;
+    transform: scale(1.01) translateY(-2px);
+}
+h2{
+    margin: 1px;
+}
+.develop{
+    background-color: gold;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    height: 100px;
+    padding: 40px;
+    flex-wrap: wrap;
+    border: 2px solid black;
+}
+
+.youtube{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 5fr 1fr;
+    border: solid black 2px;
+    margin-top:10px;   
+    overflow: scroll;
+}
+
+.webdev{
+    border: solid black 2px;
+    margin: 20px;
+    padding: 10px;
+    display: flex;
+}
+.suggest{
+
+    background-color: blueviolet;
+    border: solid 2px black;
+    padding:10px;
+}
+.video{
+    margin: 10px;
+    align-items: center;
+    padding: 10px;
+    background-color: red;
+    border: solid black 2px;
+}
+.video:hover{
+    transition: 0.3s;
+    transform: scale(1.1);
+    transform: translateY(-10px);
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    justify-content: space-evenly;
+    background-color: blue;
+    border: black solid 2px;
+    height: 100%;
+    align-items: stretch;
+}
+
+.cmnt{
+    background-color:greenyellow;
+    border: black solid 2px;
+    padding: 12px;
+    font-size: 20px;
+    
+}
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.button{
+    color: navy;
+    background-color: lightgreen;
+    border:black solid;
+    text-decoration:none;
+    border-radius: 20px;
+    padding: 7px;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.button:hover{
+    color:white;
+    background-color: darkblue;
+    border: solid aqua;
+    transition:0.3s;
+    transform: scale(1.1) translateY(-5px);
+   
+}
+.contact{
+    text-align: center;
+}
+#submit{
+    border: solid 3px;
+    border-radius: 7.5px;
+    text-align: center;
+    margin: 5px;
+}
+#submit:hover{
+    color: white;
+    background-color: black;
+}
+footer{
+    color: white;
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+    border: solid black 3px;
+    text-decoration: none;
+
+}
